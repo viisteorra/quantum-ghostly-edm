@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.wav
+shot.png
+harmonics_shot.png
+preview_*.png
